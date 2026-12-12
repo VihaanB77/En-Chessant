@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#111711">
+  <meta name="theme-color" content="#f5f6f1">
   <meta name="description" content="En Chessant — a beautifully crafted chess arena. Play, practise, solve daily puzzles and track your progress.">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light">
   <meta name="application-name" content="En Chessant">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -814,6 +814,134 @@
       .eval-bar-wrapper { width:12px; }
       .player-strip { padding:8px 10px; }
       .timer-badge { padding:7px 10px; font-size:14px; }
+    }
+
+  
+    /* Material 3-inspired En Chessant design system */
+    :root {
+      color-scheme: light;
+      --bg-dark:#f5f6f1;
+      --panel-bg:#f0f2eb;
+      --card-bg:#ffffff;
+      --text-main:#191d18;
+      --accent-color:#386a3d;
+      --border-color:#dfe4d9;
+      --square-light:#e8eee2;
+      --square-dark:#73916c;
+      --piece-white:#fffdf7;
+      --piece-black:#20291f;
+      --radius-xl:28px; --radius-l:24px; --radius-m:18px; --radius-s:14px; --radius-xs:10px;
+      --elev-1:0 1px 2px rgba(28,38,25,.08),0 2px 6px rgba(28,38,25,.05);
+      --elev-2:0 4px 12px rgba(28,38,25,.08),0 12px 32px rgba(28,38,25,.07);
+      --focus-ring:0 0 0 3px rgba(56,106,61,.22);
+    }
+    html { background:#f5f6f1; }
+    body {
+      color:#191d18;
+      background:
+        radial-gradient(ellipse at 12% 0%,rgba(207,224,193,.42),transparent 34rem),
+        radial-gradient(ellipse at 96% 8%,rgba(226,219,191,.28),transparent 30rem),
+        #f5f6f1;
+      padding:clamp(12px,2.8vw,36px);
+      align-items:flex-start;
+      font-family:"Google Sans","Google Sans Flex",Roboto,"Segoe UI",Arial,sans-serif;
+    }
+    .app-container { max-width:1360px; gap:24px; align-items:flex-start; }
+    .board-section { max-width:820px; gap:16px; }
+    .en-brand { align-items:center; padding:5px 4px 12px; }
+    .en-brand-lockup { gap:14px; }
+    .en-brand-mark {
+      width:52px;height:52px;border-radius:18px;
+      color:#fff;background:#386a3d;
+      border:0;box-shadow:0 4px 12px rgba(56,106,61,.18);
+      font-size:29px;
+    }
+    .en-brand h1 { color:#191d18;font-size:clamp(25px,3vw,32px);font-weight:700;letter-spacing:-1.25px; }
+    .en-brand p { color:#5c6659;font-size:11px;letter-spacing:.13em;font-weight:700; }
+    .en-brand-note {
+      color:#386a3d;background:#e3eddf;border:0;border-radius:999px;
+      padding:10px 15px;font-size:10px;letter-spacing:.08em;
+    }
+    .dashboard-bar,.game-toolbar,.player-strip,.analysis-panel,.quest-card,.sidebar {
+      background:#fff;border:1px solid #e2e6dd;border-radius:22px;
+      box-shadow:var(--elev-1);color:#191d18;
+    }
+    .dashboard-bar { padding:13px 14px;gap:8px; }
+    .dashboard-item {
+      color:#315d36;background:#eaf2e6;border:0;border-radius:999px;
+      padding:9px 12px;font-weight:700;font-size:12px;
+    }
+    .dash-btn,.game-action {
+      min-height:40px;border-radius:999px;padding:0 16px;
+      font-weight:600;letter-spacing:.01em;box-shadow:none;
+      transition:background .18s ease,transform .18s ease,box-shadow .18s ease;
+    }
+    .dash-btn { background:#f0f3ed;color:#303a2e;border:1px solid #e2e7dd; }
+    .dash-btn:hover,.game-action:hover { transform:translateY(-1px);box-shadow:0 3px 9px rgba(25,35,23,.10); }
+    .game-toolbar { padding:14px;gap:10px;flex-wrap:wrap; }
+    .game-toolbar-group label { color:#596356;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase; }
+    .game-select,select {
+      background:#f4f6f1!important;color:#20271e!important;border:1px solid #dfe5da!important;
+      border-radius:12px!important;min-height:42px;padding:0 34px 0 13px!important;
+    }
+    .game-action { background:#edf2e9;color:#315b35;border:0; }
+    .game-action.primary,.dash-btn.profile-dash-btn {
+      background:#386a3d!important;color:#fff!important;border:0!important;
+      box-shadow:0 2px 5px rgba(56,106,61,.18);
+    }
+    .player-strip { padding:12px 16px; }
+    .player-avatar { background:#e6eee1;color:#315d36;border:0; }
+    .player-name { color:#252d23; }
+    .timer-badge { background:#f0f3ed;color:#283328;border:0;box-shadow:none;border-radius:999px; }
+    .active-timer { background:#386a3d;color:#fff; }
+    .board-and-eval-container { gap:9px; }
+    #board {
+      border:5px solid #fff;border-radius:16px;overflow:hidden;
+      box-shadow:0 5px 18px rgba(31,43,27,.14),0 0 0 1px #dce3d7;
+    }
+    .white-1e1d7 { background-color:#e8eee2!important;color:#73916c; }
+    .black-3c85d { background-color:#73916c!important;color:#e8eee2; }
+    .eval-bar-wrapper { background:#e4e9df;border:0;border-radius:999px;box-shadow:none; }
+    .eval-bar-fill { background:#386a3d; }
+    .sidebar {
+      min-width:290px;max-height:860px;position:sticky;top:24px;overflow:hidden;
+      background:#fff;
+    }
+    .sidebar-header {
+      text-align:left;padding:19px 20px;background:#f4f6f1;
+      color:#252d23;border-bottom:1px solid #e6eae2;font-size:15px;
+    }
+    .move-log { background:#fff;padding:14px; }
+    .analysis-panel { padding:15px 10px; }
+    .analysis-metric { color:#596356; }
+    .analysis-metric span { color:#20271e; }
+    .quest-card { padding:17px; }
+    .quest-card h4 { color:#283528; }
+    .settings-launcher {
+      background:#386a3d!important;color:white!important;border:0!important;
+      box-shadow:0 4px 12px rgba(56,106,61,.25)!important;
+    }
+    .settings-pane { background:rgba(21,29,21,.42);backdrop-filter:blur(8px); }
+    .settings-card { background:#fbfcf8!important;color:#20271e!important;border:1px solid #e0e6dc!important;border-radius:28px!important;box-shadow:0 16px 48px rgba(22,34,20,.2)!important; }
+    .settings-header,.settings-section,.form-group,.settings-content { color:#20271e; }
+    .settings-title { color:#20271e!important; }
+    button:focus-visible,select:focus-visible,input:focus-visible { outline:3px solid rgba(56,106,61,.35);outline-offset:2px; }
+    @media(max-width:900px) {
+      .app-container { flex-direction:column;align-items:center; }
+      .board-section,.sidebar { width:100%;max-width:820px; }
+      .sidebar { position:static;min-height:280px; }
+    }
+    @media(max-width:560px) {
+      body { padding:10px; }
+      .en-brand-note { display:none; }
+      .en-brand { padding:4px 3px 8px; }
+      .en-brand-mark { width:46px;height:46px;border-radius:16px; }
+      .dashboard-bar { justify-content:flex-start; }
+      .game-toolbar { border-radius:18px; }
+      .board-and-eval-container { gap:5px; }
+      .eval-bar-wrapper { width:10px; }
+      .player-strip { padding:9px 11px; }
+      .timer-badge { padding:7px 11px;font-size:14px; }
     }
 
   </style>
