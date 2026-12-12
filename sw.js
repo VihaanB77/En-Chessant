@@ -1,4 +1,4 @@
-const CACHE_NAME = "en-chessant-offline-v2";
+const CACHE_NAME = "en-chessant-offline-v3";
 
 const APP_SHELL = [
   "./",
