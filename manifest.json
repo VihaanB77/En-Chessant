@@ -1,13 +1,13 @@
 {
   "name": "En Chessant",
   "short_name": "En Chessant",
-  "description": "Offline chess game and analysis app.",
+  "description": "A beautifully crafted chess arena. Play, practise, solve daily puzzles and track your progress — online or offline.",
   "start_url": "./chess.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#0f110c",
-  "theme_color": "#1f2328",
+  "theme_color": "#111711",
   "icons": [
     {
       "src": "./icons/icon-192.png",
