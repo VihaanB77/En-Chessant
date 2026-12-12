@@ -1,13 +1,13 @@
 {
   "name": "En Chessant",
   "short_name": "En Chessant",
-  "description": "A beautifully crafted chess arena. Play, practise, solve daily puzzles and track your progress — online or offline.",
+  "description": "En Chessant — a Material-inspired chess arena to play, practise, solve puzzles and track your progress.",
   "start_url": "./chess.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#0f110c",
-  "theme_color": "#111711",
+  "background_color": "#f5f6f1",
+  "theme_color": "#f5f6f1",
   "icons": [
     {
       "src": "./icons/icon-192.png",
