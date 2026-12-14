@@ -1,8 +1,8 @@
 {
   "name": "En Chessant",
   "short_name": "En Chessant",
-  "description": "En Chessant — a Material-inspired chess arena to play, practise, solve puzzles and track your progress.",
-  "start_url": "./chess.html",
+  "description": "En Chessant — a chess home for thoughtful play, guided learning and daily puzzles.",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
