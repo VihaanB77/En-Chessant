@@ -946,7 +946,8 @@
 
   </style>
 </head>
-<body>
+<body><a class="home-return" href="./" aria-label="Back to En Chessant home">♞ <span>Home</span></a>
+<style>.home-return{position:fixed;top:14px;left:16px;z-index:1500;display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:999px;background:#fff;color:#315b43;border:1px solid #dfe5db;box-shadow:0 4px 16px #1d302018;font:700 13px/1.2 "Google Sans","Segoe UI",Arial,sans-serif;text-decoration:none;transition:transform .2s}.home-return:hover{transform:translateY(-2px)}@media(max-width:600px){.home-return{top:8px;left:8px;padding:8px 11px}.home-return span{display:none}}</style>
 <button id="settings-btn" class="settings-launcher" type="button" aria-label="Open settings">⚙️</button>
 <div class="app-container">
   <div class="board-section">
@@ -2713,6 +2714,11 @@ $(document).ready(function() {
   if(savedOverlay) { $('#board-texture').val('custom-overlay'); applyCustomOverlay(savedOverlay); }
   loadSavedPieceStyle();
   if (!localStorage.getItem('chessPieceStyle')) { activePieceStyle = '8-bit'; $('#piece-style').val('8-bit'); localStorage.setItem('chessPieceStyle','8-bit'); refreshBoardPieces(); }
+  const launchParams = new URLSearchParams(window.location.search);
+  const launchTime = launchParams.get('time');
+  if (['3','5','10','15','30'].includes(launchTime)) $('#time-control').val(launchTime);
+  const launchBot = launchParams.get('bot');
+  if (launchBot && BOTS.some(bot => bot.id === launchBot)) $('#bot-select').val(launchBot);
   initBotSelector();
   initAppSettings();
   initProfileMenu();
@@ -2721,6 +2727,7 @@ $(document).ready(function() {
   updateDashboardUI();
   resetGame();
   loadSavedPlayerName();
+  if (launchParams.get('mode') === 'puzzle') window.setTimeout(() => $('#puzzle-btn').trigger('click'), 650);
 });
 
 function openProfile() {
