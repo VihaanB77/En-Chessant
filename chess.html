@@ -1026,10 +1026,11 @@ html,body{background:#f5f8f5!important;color:#202b25!important}
 .eval-bar-wrapper{background:#e5eee7!important}.eval-bar-fill{background:#188038!important}
 button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #188038!important}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL@20..48,400,0..1&display=block" rel="stylesheet"><style id="material-symbols-rounded">.material-symbols-rounded{font-family:'Material Symbols Rounded';font-weight:normal;font-style:normal;font-size:24px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-flex;white-space:nowrap;word-wrap:normal;direction:ltr;-webkit-font-feature-settings:'liga';-webkit-font-smoothing:antialiased;font-feature-settings:'liga';font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;vertical-align:middle}.mode-icon .material-symbols-rounded{font-size:28px}.material-symbols-rounded.filled{font-variation-settings:'FILL' 1,'wght' 500,'GRAD' 0,'opsz' 24}</style>
 </head>
 <body><a class="home-return" href="./" aria-label="Back to En Chessant home">♞ <span>Home</span></a>
 <style>.home-return{position:fixed;top:14px;left:16px;z-index:1500;display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:999px;background:#fff;color:#315b43;border:1px solid #dfe5db;box-shadow:0 4px 16px #1d302018;font:700 13px/1.2 Roboto,"Segoe UI",Arial,sans-serif;text-decoration:none;transition:transform .2s}.home-return:hover{transform:translateY(-2px)}@media(max-width:600px){.home-return{top:8px;left:8px;padding:8px 11px}.home-return span{display:none}}</style>
-<button id="settings-btn" class="settings-launcher" type="button" aria-label="Open settings">⚙️</button>
+<button id="settings-btn" class="settings-launcher" type="button" aria-label="Open settings"><span class="material-symbols-rounded" aria-hidden="true">settings</span></button>
 <div class="app-container">
   <div class="board-section">
     <div class="en-brand" aria-label="En Chessant">
@@ -1049,8 +1050,8 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
       <div class="dashboard-item" id="coins-display">🪙 0</div>
       <button id="early-chest-btn" class="dash-btn chest-btn">🌅 Early</button>
       <button id="night-chest-btn" class="dash-btn chest-btn">🌙 Night</button>
-      <button id="puzzle-btn" class="dash-btn">🧩 Daily Puzzle</button>
-      <button id="hint-btn" class="dash-btn" style="display:none; background:#8a6d3b;">💡 Hint</button>
+      <button id="puzzle-btn" class="dash-btn"><span class="material-symbols-rounded" aria-hidden="true">extension</span> Daily Puzzle</button>
+      <button id="hint-btn" class="dash-btn" style="display:none; background:#8a6d3b;"><span class="material-symbols-rounded" aria-hidden="true">lightbulb</span> Hint</button>
       <button id="history-btn" class="dash-btn">📜 History</button>
       <button id="shop-btn" class="dash-btn">🛒 Shop</button>
       <button id="profile-btn" class="dash-btn profile-dash-btn">👤 Profile</button>
@@ -1135,7 +1136,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 
     <!-- DAILY QUESTS PANEL -->
     <div class="quest-card">
-      <h4>🎯 Daily Quests</h4>
+      <h4><span class="material-symbols-rounded" aria-hidden="true">target</span> Daily Quests</h4>
       <div id="quests-list"></div>
     </div>
   </div>
@@ -1153,7 +1154,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
   <div class="settings-card">
     <div class="settings-header">
       <div>
-        <div class="settings-title">⚙️ Settings</div>
+        <div class="settings-title"><span class="material-symbols-rounded" aria-hidden="true">settings</span> Settings</div>
         <div style="font-size:12px; opacity:.7; margin-top:3px;">Game, board, pieces and profile</div>
       </div>
       <button id="settings-close-btn" class="settings-close" type="button">✕</button>
@@ -1276,7 +1277,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
       </div>
 
       <div class="settings-section">
-        <h4>🔊 Sound</h4>
+        <h4><span class="material-symbols-rounded" aria-hidden="true">volume_up</span> Sound</h4>
         <div class="setting-toggle"><span>Move sounds</span><input type="checkbox" id="move-sounds" checked></div>
         <div class="setting-toggle"><span>Checkmate sound</span><input type="checkbox" id="checkmate-sound" checked></div>
         <div class="form-group"><label for="sound-volume">Volume</label><input id="sound-volume" type="range" min="0" max="100" value="70" style="width:130px;"></div>
@@ -1440,7 +1441,7 @@ function updateQuestProgress(questId, amount = 1) {
       q.claimed = true;
       coins += q.reward;
       localStorage.setItem('chess_coins', coins);
-      alert(`🎯 Quest Completed: "${q.desc}"! Received +${q.reward} Coins!`);
+      alert(`<span class="material-symbols-rounded" aria-hidden="true">target</span> Quest Completed: "${q.desc}"! Received +${q.reward} Coins!`);
     }
     saveQuests();
     renderQuests();
@@ -1611,7 +1612,7 @@ $('#hint-btn').on('click', () => {
   if (correctMove) {
     removeHighlights();
     $('#board .square-' + correctMove.from).addClass('highlight-hint');
-    alert(`💡 Hint: Move the piece on ${correctMove.from.toUpperCase()}!`);
+    alert(`<span class="material-symbols-rounded" aria-hidden="true">lightbulb</span> Hint: Move the piece on ${correctMove.from.toUpperCase()}!`);
   }
 });
 
