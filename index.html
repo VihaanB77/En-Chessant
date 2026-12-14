@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en">
-<head><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,400..700&display=swap" rel="stylesheet">
+<head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f4f6ef"><meta name="description" content="Play chess, sharpen your strategy and build your chess instincts with En Chessant.">
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icons/favicon-32.png"><title>En Chessant — Think. Play. Improve.</title>
 <style>
 :root{color-scheme:light;--bg:#f4f6ef;--surface:#fff;--surface2:#e9eee4;--ink:#20271f;--muted:#687366;--green:#315b43;--green2:#dceadd;--line:#dfe5db;--shadow:0 18px 50px #263b2512;--r:28px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Google Sans Flex","Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{max-width:1160px;margin:auto;padding:0 28px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Roboto,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{max-width:1160px;margin:auto;padding:0 28px}
 .topbar{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:20px;letter-spacing:-.5px}.brand-mark{width:42px;height:42px;border-radius:15px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:27px;box-shadow:0 7px 18px #315b4330}.nav{display:flex;align-items:center;gap:30px;color:var(--muted);font-weight:600}.nav a:hover{color:var(--green)}.nav-cta,.primary{background:var(--green);color:white;border:0;border-radius:999px;padding:12px 21px;font-weight:700;box-shadow:0 6px 16px #315b4325;transition:.2s}.nav-cta:hover,.primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px #315b4330}
 .hero{padding:62px 0 68px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:52px}.eyebrow{display:inline-flex;gap:9px;align-items:center;background:var(--green2);color:var(--green);border-radius:999px;padding:8px 13px;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:#54845e}.hero h1{font-size:clamp(46px,6.5vw,76px);line-height:.99;letter-spacing:-.065em;margin:22px 0 20px;max-width:620px}.hero h1 span{color:var(--green)}.hero p{font-size:18px;line-height:1.65;color:var(--muted);max-width:510px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.secondary{border:1px solid var(--line);background:#fff;border-radius:999px;padding:12px 20px;font-weight:700;transition:.2s}.secondary:hover{background:var(--surface2)}.hero-note{font-size:12px;color:var(--muted);margin-top:18px}
 .hero-art{position:relative;min-height:420px;display:grid;place-items:center}.art-glow{position:absolute;width:340px;height:340px;border-radius:50%;background:#dfeadd;filter:blur(2px)}.chess-card{position:relative;width:min(100%,410px);padding:22px;background:#fff;border:1px solid #e6ebe2;border-radius:30px;box-shadow:0 28px 70px #283b281c;transform:rotate(2deg);animation:float 6s ease-in-out infinite}.mini-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;font-weight:700;margin-bottom:14px}.live-dot{width:7px;height:7px;border-radius:50%;background:#4c9362;display:inline-block;margin-right:6px}.board{display:grid;grid-template-columns:repeat(8,1fr);overflow:hidden;border-radius:14px;box-shadow:0 6px 18px #1c2d201c}.sq{aspect-ratio:1;display:grid;place-items:center;font-family:"Segoe UI Symbol",serif;font-size:clamp(22px,4vw,38px);line-height:1}.sq:nth-child(16n+1),.sq:nth-child(16n+3),.sq:nth-child(16n+5),.sq:nth-child(16n+7),.sq:nth-child(16n+10),.sq:nth-child(16n+12),.sq:nth-child(16n+14),.sq:nth-child(16n+16){background:#e7eddf}.sq:nth-child(16n+2),.sq:nth-child(16n+4),.sq:nth-child(16n+6),.sq:nth-child(16n+8),.sq:nth-child(16n+9),.sq:nth-child(16n+11),.sq:nth-child(16n+13),.sq:nth-child(16n+15){background:#789477}.white-piece{color:#fffdf5;text-shadow:0 1px 2px #263528,1px 0 #263528,-1px 0 #263528,0 -1px #263528}.black-piece{color:#202820}.floating-pill{position:absolute;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);border-radius:18px;padding:12px 16px;font-size:12px;font-weight:700}.pill-one{left:-12px;top:70px}.pill-two{right:-10px;bottom:52px}.pill-icon{font-size:18px;margin-right:7px}
@@ -45,7 +45,34 @@ body{background:#f8f9fa;color:#202124}
 .reveal{opacity:1;transform:none;transition:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
-</head>
+<style id="material-flat-refresh">
+/* Material 3-inspired, flat Google visual system */
+:root{color-scheme:light;--bg:#f8f9fa;--surface:#fff;--surface2:#f1f3f4;--ink:#202124;--muted:#5f6368;--blue:#1a73e8;--blue-soft:#e8f0fe;--line:#dadce0;--green:var(--blue);--green2:var(--blue-soft);--r:24px}
+*{font-family:Roboto,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+body{background:var(--bg);color:var(--ink)}
+.topbar{height:76px}
+.brand{font-weight:650;letter-spacing:-.35px}
+.brand-mark{background:var(--blue);border-radius:12px;box-shadow:none}
+.nav{font-weight:500;color:var(--muted)}
+.nav a:hover,.back:hover{color:var(--blue)}
+.nav-cta,.primary{background:var(--blue);border-radius:999px;box-shadow:none;font-weight:600;transition:background .16s ease}
+.nav-cta:hover,.primary:hover{background:#1765cc;transform:none;box-shadow:none}
+.hero{padding-top:52px;padding-bottom:60px}
+.hero h1{color:var(--ink);font-weight:650;letter-spacing:-.055em}
+.hero p,.section-head p{color:var(--muted)}
+.eyebrow,.kicker{color:var(--blue);font-weight:650;letter-spacing:.08em}
+.chess-card,.mode,.learn-band{box-shadow:none!important;border:1px solid var(--line);border-radius:24px}
+.mode{background:var(--surface);transition:border-color .16s ease,background .16s ease}
+.mode:hover{transform:none;border-color:#9bbcf3;background:#fcfdff;box-shadow:none}
+.mode-icon{background:var(--blue-soft);color:var(--blue);border-radius:14px}
+.mode-link{color:var(--blue);font-weight:600}
+.learn-band{background:var(--blue-soft);border:0}
+.learn-band p{color:#3c4043}
+.learn-symbol{color:var(--blue)}
+.footer{color:var(--muted)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style></head>
 <body><div class="wrap">
 <header class="topbar"><a class="brand" href="./"><span class="brand-mark">♞</span><span>En Chessant</span></a><nav class="nav" aria-label="Main navigation"><a href="#modes">Play</a><a href="learn.html">Learn</a><a href="chess.html">Your arena</a><a class="nav-cta" href="chess.html">Play now&nbsp; ↗</a></nav></header>
 <main>
