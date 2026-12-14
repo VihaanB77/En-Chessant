@@ -1,8 +1,10 @@
-const CACHE_NAME = "en-chessant-offline-v4";
+const CACHE_NAME = "en-chessant-offline-v5";
 
 const APP_SHELL = [
   "./",
+  "./index.html",
   "./chess.html",
+  "./learn.html",
   "./manifest.json",
   "./icons/favicon-32.png",
   "./icons/apple-touch-icon.png",
