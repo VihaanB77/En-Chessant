@@ -1,4 +1,4 @@
-const CACHE_NAME = "en-chessant-offline-v9";
+const CACHE_NAME = "en-chessant-offline-v10";
 
 const APP_SHELL = [
   "./",
@@ -16,6 +16,7 @@ const APP_SHELL = [
 // They are downloaded and stored in Cache Storage during the first online
 // installation. After that, the app serves them locally even with no internet.
 const OFFLINE_LIBRARIES = [
+  "https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL@20..48,400,0..1&display=block",
   "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js",
   "https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js",
   "https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js",
