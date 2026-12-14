@@ -2718,8 +2718,8 @@ $(document).ready(function() {
   const launchTime = launchParams.get('time');
   if (['3','5','10','15','30'].includes(launchTime)) $('#time-control').val(launchTime);
   const launchBot = launchParams.get('bot');
-  if (launchBot && BOTS.some(bot => bot.id === launchBot)) $('#bot-select').val(launchBot);
   initBotSelector();
+  if (launchBot && BOTS.some(bot => bot.id === launchBot)) $('#bot-select').val(launchBot);
   initAppSettings();
   initProfileMenu();
   checkDailyStreak();
