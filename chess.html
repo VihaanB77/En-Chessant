@@ -1013,7 +1013,20 @@ button.btn-secondary{background:#e6f4ea!important;color:#137333!important;border
 button, .dash-btn, .game-action, .home-return{transition:background .18s ease,color .18s ease,transform .18s ease}
 button:hover,.dash-btn:hover,.game-action:hover{transform:translateY(-1px)!important}
 button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #188038!important;outline-offset:3px!important}
-</style></head>
+</style>
+<style id="green-final-override">
+:root{--accent-color:#188038!important;--border-color:#d7e3d9!important;--square-light:#edf4ee!important;--square-dark:#82ad8b!important}
+html,body{background:#f5f8f5!important;color:#202b25!important}
+.en-brand-mark,.game-action.primary,.dash-btn.profile-dash-btn,.settings-launcher,button.btn-primary{background:#188038!important;color:#fff!important}
+.en-brand-note,.dashboard-item,.game-action,button.btn-secondary{background:#e6f4ea!important;color:#137333!important;border-color:#d7e3d9!important}
+.home-return{color:#137333!important;border-color:#d7e3d9!important}
+.player-avatar{background:#e6f4ea!important;color:#137333!important}
+.active-timer{background:#188038!important;color:#fff!important}
+.white-1e1d7{background:#edf4ee!important}.black-3c85d{background:#82ad8b!important}
+.eval-bar-wrapper{background:#e5eee7!important}.eval-bar-fill{background:#188038!important}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #188038!important}
+</style>
+</head>
 <body><a class="home-return" href="./" aria-label="Back to En Chessant home">♞ <span>Home</span></a>
 <style>.home-return{position:fixed;top:14px;left:16px;z-index:1500;display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:999px;background:#fff;color:#315b43;border:1px solid #dfe5db;box-shadow:0 4px 16px #1d302018;font:700 13px/1.2 Roboto,"Segoe UI",Arial,sans-serif;text-decoration:none;transition:transform .2s}.home-return:hover{transform:translateY(-2px)}@media(max-width:600px){.home-return{top:8px;left:8px;padding:8px 11px}.home-return span{display:none}}</style>
 <button id="settings-btn" class="settings-launcher" type="button" aria-label="Open settings">⚙️</button>
